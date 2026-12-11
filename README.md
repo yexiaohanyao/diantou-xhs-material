@@ -4,6 +4,6 @@
 
 https://yexiaohanyao.github.io/diantou-xhs-material/
 
-登录页任意提交即可进入，不核对账号或密码。1192 张封面和详情图放在 `materials/` 里，和页面同源。
+登录只接受已开通的六个账号。访问密码不写在这个说明里。素材列表是空的，旧笔记页面不再提供。
 
 仓库 Settings → Pages 需要选择 **Deploy from a branch**，分支 `gh-pages`，目录 `/ (root)`。
